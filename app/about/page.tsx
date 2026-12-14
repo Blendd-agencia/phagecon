@@ -203,6 +203,9 @@ export default function About() {
               </article>
             ))}
           </div>
+          <div className="team-action">
+            <a className="button" href="/careers">Join our team <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </section>
       <section id="experience" className="container spacious">

@@ -355,3 +355,9 @@ main:has(> #home) {overflow-x:clip}
   font-size: var(--copy-size);
   line-height: 1.65;
 }
+
+.team-action {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(32px, 4vw, 56px);
+}
