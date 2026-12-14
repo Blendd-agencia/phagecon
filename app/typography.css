@@ -210,7 +210,7 @@ main.about-page section[id] {
   letter-spacing: -0.02em;
 }
 .about-page .team-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .team-portrait,
 .team-profile .team-monogram {
@@ -242,13 +242,17 @@ main.about-page section[id] {
   transform: scale(1.27);
   transform-origin: 42% 12%;
 }
+.team-portrait .joao-gomes,
+.team-portrait .gualter-gaspar {
+  object-position: 50% 20%;
+}
 .team-portrait .sonia-garrido {
   object-position: 50% 0;
 }
 .team-profile > p {
   font-size: 15px;
 }
-@media (max-width: 850px) {
+@media (max-width: 1000px) {
   .about-page .team-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
