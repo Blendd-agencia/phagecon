@@ -41,15 +41,19 @@ const milestones = [
   ],
 ];
 const team = [
-  ['JV', 'Joana Valente', 'Head of Operations'],
-  ['JP', 'João Paulino', 'Business Development Department'],
-  ['BB', 'Bruna Berardo', 'Head of Quality Assurance'],
-  ['RR', 'Rita Ramos', 'Head of Pharmacovigilance'],
-  ['SG', 'Sónia Garrido', 'Head of Good Manufacturing Practice'],
+  { initials: 'JV', name: 'Joana Valente', role: 'Head of Operations' },
+  { initials: 'JP', name: 'João Paulino', role: 'Business Development Department', photo: 'joao-paulino' },
+  { initials: 'BB', name: 'Bruna Berardo', role: 'Head of Quality Assurance', photo: 'bruna-berardo' },
+  { initials: 'RR', name: 'Rita Ramos', role: 'Head of Pharmacovigilance', photo: 'rita-ramos' },
+  { initials: 'RA', name: 'Regulatory Affairs', role: '' },
+  {
+    initials: 'SG',
+    name: 'Sónia Garrido',
+    role: 'Head of Good Manufacturing Practice',
+    photo: 'sonia-garrido',
+  },
 ];
-// Only display percentages after PHAGECON identifies the metric.
-const growthMetric: string = '';
-function GrowthChart({ metric }: { metric: string }) {
+function GrowthChart() {
   const points = [
     [2010, 21],
     [2016, 37],
@@ -58,9 +62,9 @@ function GrowthChart({ metric }: { metric: string }) {
   ].map(([year, value]) => ({ year, value, x: 28 + (year - 2010) * 18, y: 155 - value * 2.35 }));
   return (
     <figure>
-      <figcaption>{metric}</figcaption>
+      <figcaption>International revenue (%)</figcaption>
       <svg
-        viewBox="0 0 330 156"
+        viewBox="0 -6 330 166"
         role="img"
         aria-label={points.map((p) => p.year + ' ' + p.value + '%').join(', ')}
       >
@@ -153,7 +157,7 @@ export default function About() {
               </li>
             ))}
           </ol>
-          <div className="reach">
+          <div className="reach" id="international-reach">
             <div>
               <h3>Our growth and international reach</h3>
               <p>
@@ -162,7 +166,7 @@ export default function About() {
                 and innovative organisation, ready to respond to our clients’ challenges.
               </p>
             </div>
-            {growthMetric && <GrowthChart metric={growthMetric} />}
+            <GrowthChart />
             <div className="continents">
               <strong>4</strong> continents
             </div>
@@ -170,12 +174,6 @@ export default function About() {
         </div>
       </section>
       <section className="leadership container spacious" id="leadership">
-        <figure>
-          <div className="director-photo" role="img" aria-label="Catarina Cardoso" />
-          <figcaption>
-            Catarina Cardoso<small>Executive Director</small>
-          </figcaption>
-        </figure>
         <div>
           <p className="section-kicker">A message from our Executive Director</p>
           <blockquote>
@@ -183,6 +181,9 @@ export default function About() {
             combine expertise, agility, innovation and strong execution to turn complexity into solutions and
             create lasting value for our clients.”
           </blockquote>
+          <p className="director-name">
+            Catarina Cardoso <span>Executive Director</span>
+          </p>
         </div>
       </section>
       <section className="team-section spacious" id="team">
@@ -192,19 +193,27 @@ export default function About() {
             and collaboration to respond to our clients’ needs.
           </SectionHeading>
           <div className="team-grid">
-            {team.map(([initials, name, role]) => (
+            {team.map(({ initials, name, role, photo }) => (
               <article className="team-profile" key={name}>
-                <div className="team-monogram" aria-hidden="true">
-                  {initials}
-                  <span>PHAGECON</span>
-                </div>
+                {photo ? (
+                  <div className="team-portrait">
+                    <img src={`/assets/people/${photo}.webp`} className={photo} alt="" loading="lazy" />
+                  </div>
+                ) : (
+                  <div className="team-monogram" aria-hidden="true">
+                    {initials}
+                    <span>PHAGECON</span>
+                  </div>
+                )}
                 <h3>{name}</h3>
-                <p>{role}</p>
+                {role && <p>{role}</p>}
               </article>
             ))}
           </div>
           <div className="team-action">
-            <a className="button" href="/careers">Join our team <span aria-hidden="true">↗</span></a>
+            <a className="button" href="/careers">
+              Join our team <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
       </section>

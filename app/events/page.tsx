@@ -26,7 +26,14 @@ export default function Events() {
         <SectionHeading label="Meet. Learn. Exchange." title="Upcoming events & training." />
         <EventBrowser />
       </section>
-      <section className="training-banner container">
+      <section id="team-training" className="training-banner container">
+        <img
+          src="/assets/training-session.webp"
+          width="1671"
+          height="941"
+          loading="lazy"
+          alt="Illustration of a trainer leading an interactive PHAGECON workshop"
+        />
         <div>
           <p className="section-kicker">Designed around your needs</p>
           <h2>Bring the learning to your team.</h2>
