@@ -49,3 +49,54 @@
 @media print{.service-experience .phase-panel[hidden]{display:block!important}}
 
 .service-experience .hero:before{mask-image:linear-gradient(90deg,transparent,#000 45%);inset:0 0 0 35%;background:linear-gradient(0deg,#301c6b,transparent 75%),var(--service-image) center/cover}.service-experience .hero{background:none}.service-experience .hero .about-glow{opacity:.7}.service-experience .page-marquee{margin-top:0}
+
+/* Shared service layout */
+.service-experience .hero h1.service-title,.service-experience .phase-story .eyebrow,.service-experience .end .eyebrow{font-size:var(--label-size);letter-spacing:.12em;max-width:none;line-height:1.55}
+.service-experience .hero .hero-copy>p.hero-headline{font-size:var(--display-size);max-width:100%;letter-spacing:-.034em;line-height:1.08;text-wrap:balance}
+.service-experience .hero .hero-copy>p.intro:not(.eyebrow):not(.crumb){font-size:var(--copy-size);line-height:1.65;max-width:64ch;color:#f0eafa}
+.service-experience .hero-actions{flex-wrap:wrap}
+.service-experience .hero-actions .button,.service-experience .end .button{font-size:15px;white-space:normal;background:#087990}
+.service-experience .button:hover{background:#09647c}
+.service-experience .subtle-link{font-size:15px;white-space:normal}
+.service-experience .journey-heading h2,.service-experience .science h2,.service-experience .end h2{font-size:var(--section-size);max-width:24ch;line-height:1.12;letter-spacing:-.03em;text-wrap:balance}
+.service-experience :is(h1,h2,h3,h4,.hero-headline,.phase-name,.phase-hint,.eyebrow){overflow-wrap:anywhere}
+.service-experience .journey-heading .aside-copy,.service-experience .phase-story>p:not(.eyebrow),.service-experience .science .science-intro,.service-experience .end-side>p{font-size:var(--copy-size);line-height:1.65;max-width:46ch}
+.service-experience .phase-content,.service-experience .science-grid{grid-template-columns:minmax(0, .86fr) minmax(0,1.14fr);gap:5%}
+.service-experience .phase-tabs{scroll-margin-top:118px}
+.service-experience .phase-story h3{font-size:var(--subtitle-size);max-width:100%;line-height:1.16;text-wrap:balance}
+.service-experience .phase-tab .phase-hint{font-size:13px}
+.service-experience .phase-tab .phase-name{font-size:clamp(16px,1.5vw,23px)}
+.service-experience .phase-footer button,.service-experience .phase-footer p{font-size:14px;white-space:normal;line-height:1.45}
+.service-experience .phase-footer button{text-align:right}
+.activity-list{display:grid;gap:16px;justify-items:start}
+.activity-card{width:100%;background:linear-gradient(125deg,#a994ff1c,#ffffff06);border:1px solid #ffffff24;border-radius:12px;padding:clamp(20px,2.1vw,34px)}
+.activity-card h4,.activity-card h3{font:600 clamp(21px,1.6vw,26px)/1.22 Syne,sans-serif;letter-spacing:-.015em}
+.activity-card p,.activity-card li{font-size:var(--copy-size);line-height:1.55;color:#e8e2f5}
+.activity-card p,.activity-card ul{margin:14px 0 0}
+.activity-card ul{padding:0 0 0 18px}
+.activity-card li+li{margin-top:7px}
+.activity-card li::marker{color:#8edfea}
+.science .activity-card{background:#ffffff46;color:#251451;border-color:#28135625}
+.science .activity-card li,.science .activity-card li::marker{color:#292554}
+.service-experience .audit-link{background:#9cdfe7;color:#251451;padding:clamp(38px,5vw,78px) 0}
+.audit-link .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.audit-link h2{font-size:var(--subtitle-size);margin-top:12px;max-width:26ch}
+.audit-link a{font-weight:600;text-decoration:underline;text-underline-offset:6px;line-height:1.8}
+@media(max-width:850px){
+.service-experience .phase-content,.service-experience .science-grid{grid-template-columns:1fr;gap:26px}
+.service-experience .phase-tabs{display:flex;flex-wrap:wrap;gap:8px;border:0;scroll-margin-top:90px}
+.service-experience .phase-tabs:before,.service-experience .phase-tab:after{display:none}
+.service-experience .phase-tab,.service-experience .phase-tab:first-child{display:flex;gap:8px;align-items:center;border:1px solid #ffffff3d;border-radius:9px;padding:9px 11px;color:#e1dbf2}
+.service-experience .phase-tab[aria-selected=true]{background:#ffffff1a;border-color:var(--cyan)}
+.service-experience .phase-tab .phase-dot{margin:0;flex-shrink:0}
+.service-experience .phase-tab .phase-name{margin:0;font-size:15px}
+.service-experience .phase-tab .phase-hint{display:none}
+.audit-link .wrap{display:grid;gap:16px}
+}
+@media(max-width:480px){
+.service-experience .hero-actions .button{font-size:14px;padding:13px}
+.service-experience .hero .hero-copy>p.hero-headline{font-size:clamp(26px,7vw,32px)}
+.service-experience .phase-footer{display:grid;gap:8px;justify-items:start}
+.service-experience .phase-footer p{max-width:none}
+.service-experience .phase-footer button{text-align:left}
+}

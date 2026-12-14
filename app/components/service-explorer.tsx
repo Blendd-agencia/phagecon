@@ -20,7 +20,8 @@ export function ServiceExplorer({ stages, children }: { stages: StageLink[]; chi
         const target = document.getElementById(hash);
         const scope = target?.closest('details');
         if (scope) scope.open = true;
-        if (index >= 0 || scope) target?.scrollIntoView({ block: 'start' });
+        if (index >= 0) document.querySelector('.phase-tabs')?.scrollIntoView({block:'start'});
+        else if(scope) target?.scrollIntoView({ block: 'start' });
       });
     };
     sync();
@@ -31,7 +32,10 @@ export function ServiceExplorer({ stages, children }: { stages: StageLink[]; chi
   const select = (index: number, focus = false) => {
     setActive(index);
     history.replaceState(null, '', `#phase-${stages[index].id}`);
-    if (focus) links.current[index]?.focus({ preventScroll: true });
+    if (focus) {
+      links.current[index]?.focus({ preventScroll: true });
+      links.current[index]?.parentElement?.scrollIntoView({block:'start'});
+    }
   };
   const enhanced = active !== null;
   return <>
