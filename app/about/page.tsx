@@ -42,7 +42,7 @@ const milestones = [
 ];
 const team = [
   { initials: 'JV', name: 'Joana Valente', role: 'Head of QMS', photo: 'joana-valente' },
-  { initials: 'JP', name: 'João Paulino', role: 'Business Development Department', photo: 'joao-paulino' },
+  { initials: 'JP', name: 'João Paulino', role: 'Business Development Manager', photo: 'joao-paulino' },
   { initials: 'BB', name: 'Bruna Berardo', role: 'Head of Quality Assurance', photo: 'bruna-berardo' },
   { initials: 'RR', name: 'Rita Ramos', role: 'Head of Pharmacovigilance', photo: 'rita-ramos' },
   { initials: 'GG', name: 'Gualter Gaspar', role: 'Head of Operations', photo: 'gualter-gaspar' },
