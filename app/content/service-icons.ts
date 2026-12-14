@@ -6,5 +6,4 @@ export const serviceIcons: Record<string, string> = {
   'good-manufacturing-practices': '/assets/services/gmp.webp',
   'translations': '/assets/services/translations.webp',
   'training': '/assets/services/training.webp',
-  'tailored-services': '/assets/services/tailored-services.webp',
 };

@@ -1,6 +1,6 @@
 import { experiences } from '../content/service-experiences';
 import { services, serviceHref } from '../content/services';
-import { PageHero, ContactBand } from '../components/editorial';
+import { PageHero } from '../components/editorial';
 export const metadata = {
   title: 'Our Services | PHAGECON',
   description: 'Explore complementary areas of pharmaceutical consulting expertise.',
@@ -11,7 +11,7 @@ export default function ServicesPage() {
       <PageHero
         label="Our services"
         title="Expertise for your next challenge."
-        description="Complementary areas of expertise. One integrated partner throughout the lifecycle of your company and your health products."
+        description="Seven complementary areas of expertise. One integrated partner throughout the lifecycle of your company and your health products."
       />
       <section className="expertise-grid container" aria-label="Our expertise">
         {services.map((s, i) => (
@@ -35,7 +35,17 @@ export default function ServicesPage() {
           </a>
         ))}
       </section>
-      <ContactBand title="Not sure where to start?" />
+      <section id="tailored-support" className="contact-band container" aria-labelledby="tailored-title">
+        <div>
+          <p className="section-kicker">Tailored support</p>
+          <h2 id="tailored-title">Does your project span several areas?</h2>
+          <p className="tailored-copy">
+            Tell us what you need to achieve, when and within what budget. We’ll bring together the right
+            specialists, agree on responsibilities with your team and keep you informed as the work progresses.
+          </p>
+        </div>
+        <a className="button" href="/quotation?service=general">Discuss your project ↗</a>
+      </section>
     </main>
   );
 }

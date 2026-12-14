@@ -341,3 +341,17 @@ main:has(> #home) {overflow-x:clip}
   .newsletter-fields{display:grid;grid-template-columns:minmax(0,1fr)}
   .newsletter-fields .button{justify-content:center}
 }
+
+.expertise-grid .expertise-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+#tailored-support {
+  margin-top: 0;
+}
+.tailored-copy {
+  max-width: 65ch;
+  margin-top: 20px;
+  color: #e5ddf6;
+  font-size: var(--copy-size);
+  line-height: 1.65;
+}

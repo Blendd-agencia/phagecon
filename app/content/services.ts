@@ -47,13 +47,6 @@ export const services: Service[] = [
       'High-quality training at a competitive cost, adapted to professionals and pharmaceutical teams.',
   },
   {
-    slug: 'tailored-services',
-    name: 'Tailored Services',
-    color: '#8bd3cb',
-    summary:
-      'Integrated pharmaceutical consulting, shaped around your requirements, guidelines and expectations.',
-  },
-  {
     slug: 'audits',
     name: 'Audits',
     color: '#94e3eb',
