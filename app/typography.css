@@ -232,6 +232,11 @@ main.about-page section[id] {
   object-position: 50% 34%;
   filter: grayscale(1) contrast(1.05);
 }
+.team-portrait .joana-valente {
+  object-position: 50% 7%;
+  transform: scale(1.16);
+  transform-origin: 50% 8%;
+}
 .team-portrait .joao-paulino {
   object-position: 50% 13%;
   transform: scale(1.19);
